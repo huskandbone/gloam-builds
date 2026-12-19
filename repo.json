@@ -1,0 +1,30 @@
+[
+  {
+    "Author": "Husk & Bone",
+    "Name": "Gloam",
+    "InternalName": "Gloam",
+    "AssemblyVersion": "0.8.0.0",
+    "Description": "Adds light inside the game's own frame, before the game's exposure and your ReShade preset: darker nights, softer shadows, lamps, fog and more, one row each. Comes with a ReShade add-on it puts in the game folder for you. /gloam opens it.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "lighting",
+      "reshade",
+      "graphics"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Lighting inside the game's frame, under your own ReShade preset.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/huskandbone/gloam-builds",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/gloam-builds/main/latest.zip?v=0.8.0.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/gloam-builds/main/latest.zip?v=0.8.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/gloam-builds/main/latest.zip?v=0.8.0.0",
+    "IconUrl": "https://raw.githubusercontent.com/huskandbone/gloam-builds/main/icon.png",
+    "LastUpdate": 1797649794,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
